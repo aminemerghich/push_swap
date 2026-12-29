@@ -15,6 +15,7 @@
 
 # include <stdlib.h>
 # include <unistd.h>
+# include <limits.h>
 
 typedef struct s_node
 {
@@ -45,5 +46,9 @@ void	rr(t_stack *a, t_stack *b);
 void	rra(t_stack *a);
 void	rrb(t_stack *b);
 void	rrr(t_stack *a, t_stack *b);
+int		is_space(char c);
+int		read_int(const char **s, int *out);
+int		has_value(t_stack *a, int value);
+int		parse_args(t_stack *a, int argc, char **argv);
 
 #endif
