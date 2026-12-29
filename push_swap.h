@@ -51,5 +51,6 @@ int		read_int(const char **s, int *out);
 int		has_value(t_stack *a, int value);
 int		parse_args(t_stack *a, int argc, char **argv);
 void	assign_ranks(t_stack *a);
+double	compute_disorder(t_stack *a);
 
 #endif
