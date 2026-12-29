@@ -53,5 +53,8 @@ int		parse_args(t_stack *a, int argc, char **argv);
 void	assign_ranks(t_stack *a);
 double	compute_disorder(t_stack *a);
 void	sort_small(t_stack *a, t_stack *b);
+void	push_min(t_stack *a, t_stack *b);
+void	sort_simple(t_stack *a, t_stack *b);
+void	sort_medium(t_stack *a, t_stack *b);
 
 #endif
